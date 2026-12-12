@@ -1,0 +1,29 @@
+name: radio_chat
+description: "רדיו צ'אט / Radio Chat – live radio (audio + video) with a real-time YouTube-style chat overlay, Hebrew/Arabic/English."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.2
+  just_audio: ^0.9.40
+  audio_session: ^0.1.21
+  video_player: ^2.9.2
+  google_fonts: ^6.2.1
+  intl: any # version is pinned by flutter_localizations
+  http: ^1.2.2 # used by the pluggable AI auto-reply client
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
